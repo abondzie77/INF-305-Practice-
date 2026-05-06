@@ -1,3 +1,4 @@
 This is my first Git and GitHub practice file.
 I am learning how to track changes, commit work, and collaborate using version control.
 This is sentence was added directly on Github.
+This sentence was added locally after pulling from GitHub.
